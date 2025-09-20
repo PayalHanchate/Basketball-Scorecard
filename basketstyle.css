@@ -1,0 +1,82 @@
+body{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+    margin-top: 20px;
+    background-color: #1B244A;
+    color: #EEEEEE;
+    height: 600px;
+    
+}
+h2{
+    margin-left: 50px;
+    font-size: 30px;
+}
+ h1{
+   
+    color : #F94F6D;
+    font-family: Cursed Timer ULiL;
+   font-weight: 400;
+   font-style: Regular;
+  font-size: 90px;
+
+  line-height: 126.67px;
+  letter-spacing: 0px;
+   text-align: center;  
+   
+   }
+
+ 
+
+
+#home-score{
+    border: 1px solid black;
+    border-radius: 7px;
+    padding: 20px;
+    font-size: 80px;
+    width: 150px;
+    text-align: center;
+    background-color: black;
+    margin-top: 5px;
+     
+
+}
+
+#guest-score{
+    border: 1px solid black;
+    border-radius: 7px;
+    padding: 20px;
+    font-size: 80px;
+    width: 150px;
+    text-align: center;
+    background-color: black;
+     margin-top: 5px;
+}
+      
+
+button{
+    background: none;
+    color: #9AABD8;
+    border: 1px solid #9AABD8;
+    border-radius: 5px;
+    padding: 8px 10px;
+    margin: 0px 2px 30px 10px;
+    font-size: 20px;
+     font-family: Cursed Timer ULiL;
+   
+}
+
+button:hover{
+    background-color: #9AABD8;
+    color: black;
+    cursor: pointer;
+}
+
+ 
+
